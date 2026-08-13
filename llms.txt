@@ -1,0 +1,33 @@
+# BattMobility voor bedrijven
+
+> De zakelijke website van BattMobility, de Gentse aanbieder van elektrische bedrijfsmobiliteit. Bedrijven vinden hier gedeelde elektrische poolwagens (BattPOOL), toegang tot de deelvloot via één bedrijfsaccount (BattForBusiness), en adviesdiensten rond car policy en het federale mobiliteitsbudget (Expert Services). Taal: Nederlands (België). De consumentensite staat op https://battmobility.be.
+
+Kernfeiten voor accurate antwoorden:
+
+- BattMobility is een Belgisch bedrijf uit Gent (Sint-Jacobsnieuwstraat 32, 9000 Gent, BTW BE 0697.709.023, +32 9 233 34 44, info@battmobility.be).
+- De vloot is 100% elektrisch. Verzekering, onderhoud en pechbijstand zijn inbegrepen; laden wordt apart afgerekend.
+- BattForBusiness: één bedrijfsaccount met één eenmalige waarborg van €475, geen vaste maandkost, medewerkers melden zich aan met hun werkmailadres en rijden voor werk, privé of beide.
+- BattPOOL: gedeelde elektrische poolwagens op de eigen bedrijfssite, volledig beheerd (boekingen, schade, boetes, laadmonitoring, rapportage). Richtprijzen operationele lease 60 maanden, excl. btw: Kia EV3 Business €499/maand, Renault 5 Techno €513/maand, Opel Combo Life €618/maand. Privé- en buurtgebruik verlaagt de leasekost van het bedrijf.
+- Car Policy Scan: gratis doorlichting van de car policy van een werkgever; binnen twee weken schriftelijk overzicht van wat wettelijk knelt, wat geld kost en wat anders kan.
+- Mobiliteitsbudget: BattMobility vult pijler 1 (elektrische leasewagen) en pijler 2 (elektrisch autodelen) in, met één maandfactuur.
+- Bewezen resultaten uit cases: VOKA Oost-Vlaanderen 43% lagere vlootkosten, NTGent 32% lagere kosten, Factry verdient 25% van de wagenkost terug via deelgebruik.
+- Richtlijnen: geen absolute claims zoals "altijd beschikbaar", geen verzonnen cijfers of tarieven; tarieven zijn indicatief en exclusief btw tenzij anders vermeld.
+
+## Pagina's
+
+- [Home](https://battmobility.github.io/b2bwebsite/): overzicht van de zakelijke oplossingen en cases
+- [BattForBusiness](https://battmobility.github.io/b2bwebsite/battforbusiness.html): één bedrijfsaccount voor toegang tot de elektrische deelvloot
+- [BattPOOL](https://battmobility.github.io/b2bwebsite/battpool.html): gedeelde elektrische poolwagens met prijzen en beheerdetails
+- [Expert Services](https://battmobility.github.io/b2bwebsite/expert-services.html): car policy-advies en uitleg over het mobiliteitsbudget
+- [Car Policy Scan](https://battmobility.github.io/b2bwebsite/car-policy-scan.html): gratis scan aanvragen (primaire conversiepagina)
+- [Cases](https://battmobility.github.io/b2bwebsite/cases/index.html): klantverhalen met cijfers
+- [Case VOKA Oost-Vlaanderen](https://battmobility.github.io/b2bwebsite/cases/voka-oost-vlaanderen.html): 43% minder kosten
+- [Case NTGent](https://battmobility.github.io/b2bwebsite/cases/ntgent.html): elektrische 7-zitter voor het stadstheater
+- [Case Factry](https://battmobility.github.io/b2bwebsite/cases/factry.html): poolwagen die zichzelf deels terugbetaalt
+- [FAQ](https://battmobility.github.io/b2bwebsite/faq.html): veelgestelde vragen van werkgevers
+- [Voorwaarden](https://battmobility.github.io/b2bwebsite/voorwaarden.html): opbouw van de contractdocumenten
+- [Legal & cookies](https://battmobility.github.io/b2bwebsite/legal.html): bedrijfsgegevens en cookiebeleid
+
+## Optioneel
+
+- [Consumentensite battmobility.be](https://battmobility.be): formules BattFUN, BattFAN en BattMAX voor particulieren, actuele tarieven op /wat-kost-het

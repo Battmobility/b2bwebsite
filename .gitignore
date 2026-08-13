@@ -1,0 +1,10 @@
+# Interne werkmappen: niet publiceren in de publieke repo
+01. Lay Out/
+02. Data In/
+03. Data OUT/
+
+# Systeembestanden
+.DS_Store
+Thumbs.db
+node_modules/
+website-b2b/
